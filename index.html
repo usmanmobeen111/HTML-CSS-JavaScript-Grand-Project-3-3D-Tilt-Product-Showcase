@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Markdown Notes App</title>
+
+  <!-- Poppins Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <!-- Marked.js for Markdown Parsing -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2>Grand Project 3 — <span>Markdown Notes App</span></h2>
+
+    <button id="themeToggle">
+      <i class="fa-solid fa-circle-half-stroke"></i>
+    </button>
+  </nav>
+
+  <main class="workspace">
+    <section class="editorSection">
+      <h3><i class="fa-solid fa-pen"></i> Editor</h3>
+      <textarea id="editor" placeholder="# Start typing Markdown..."></textarea>
+    </section>
+
+    <section class="previewSection">
+      <h3><i class="fa-solid fa-eye"></i> Preview</h3>
+      <div id="preview"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by <strong>Usman Mobeen</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
